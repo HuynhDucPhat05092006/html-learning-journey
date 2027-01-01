@@ -4,26 +4,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpeg" href="../06-favicons/images/favicon.jpg">
     <title>My First Website</title>
 </head>
 
 <body>
 
-    <a href="https://www.google.com/?hl=vi">
-        <button style="font-size: 25px; background-color: grey; color: lightblue; border-radius: 25px;">
-            Click Me
-        </button>
+    <!-- Links styled as buttons: go to another page -->
+    <a href="https://www.google.com/?hl=vi"
+        style="display: inline-block; padding: 5px 15px; font-size: 25px; background-color: dimgray; color: white; border-radius: 25px; text-decoration: none;">
+        Go to Google
     </a>
 
-    <a href="./page2.html">
-        <button style="font-size: 25px; background-color: grey; color: lightblue; border-radius: 25px;">
-            Click Me
-        </button>
+    <a href="./page2.html"
+        style="display: inline-block; padding: 5px 15px; font-size: 25px; background-color: dimgray; color: white; border-radius: 25px; text-decoration: none;">
+        Go to Page 2
     </a>
 
+    <!-- Button: runs an action on this page -->
     <button onclick="doSomething()"
-        style="font-size: 25px; background-color: grey; color: lightblue; border-radius: 25px;">
-        Click Me
+        style="font-size: 25px; background-color: dimgray; color: white; border-radius: 25px;">
+        Change Greeting
     </button>
 
     <p id="greeting">Hello</p>
