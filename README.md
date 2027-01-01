@@ -2,7 +2,7 @@
 
 My hands-on practice while learning HTML, one folder per lesson. The commit history shows my progress, including the mistakes I found and fixed along the way.
 
-**Progress:** 11 of 13 lessons completed
+**Progress:** 13 of 13 lessons completed
 
 ## Lessons
 
@@ -19,8 +19,8 @@ My hands-on practice while learning HTML, one folder per lesson. The commit hist
 | 09 | [Lists](./09-lists/index.html) | Unordered, ordered, nested and description lists | ✅ Done |
 | 10 | [Tables](./10-tables/index.html) | Table header, body, rows and cells | ✅ Done |
 | 11 | [Buttons](./11-buttons/index.html) | Links versus buttons, and a click event | ✅ Done |
-| 12 | Forms | | ⏳ Next |
-| 13 | Headers and footers | | Planned |
+| 12 | [Forms](./12-forms/index.html) | Input types, labels, validation, radio groups, file upload | ✅ Done |
+| 13 | [Headers and footers](./13-headers-and-footers/index.html) | Page layout with header, nav, main and footer | ✅ Done |
 
 ## Run it locally
 
