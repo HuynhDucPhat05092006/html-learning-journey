@@ -4,53 +4,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="icon" type="image/jpeg" href="../06-favicons/images/favicon.jpg">
+    <title>Forms</title>
 </head>
 
 <body>
 
     <!-- <form action="index.php" method="GET"></form> -->
 
+    <!-- index.php does not exist yet: submitting needs a backend -->
     <form action="index.php" method="POST" enctype="multipart/form-data">
 
         <label for="username">Username</label>
-        <input type="text" id="username" placeholder="Enter your username" minlength="6" maxlength="15" required>
+        <input type="text" id="username" name="username" placeholder="Enter your username" minlength="6" maxlength="15" required>
         <br>
 
         <label for="password">Password</label>
-        <input type="password" id="password" placeholder="Enter your password" minlength="6" maxlength="15" required>
+        <input type="password" id="password" name="password" placeholder="Enter your password" minlength="6" maxlength="15" required>
         <br>
 
         <label for="email">Email</label>
-        <input type="email" id="email" placeholder="Enter your email">
+        <input type="email" id="email" name="email" placeholder="Enter your email">
         <br>
 
         <label for="phone">Phone #</label>
-        <input type="tel" id="phone" placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+        <input type="tel" id="phone" name="phone" placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
         <br>
 
         <label for="bday">Birthdate</label>
-        <input type="date" id="bday">
+        <input type="date" id="bday" name="bday">
         <br>
 
         <label for="quantity">Quantity</label>
-        <input type="number" id="quantity" min="0" max="99" value="1">
+        <input type="number" id="quantity" name="quantity" min="0" max="99" value="1">
         <br>
 
-        <label>Title</label>
+        <fieldset>
+            <legend>Title</legend>
 
-        <input type="radio" id="mr" name="title" value="Mr.">
-        <label for="mr">Mr.</label>
+            <input type="radio" id="mr" name="title" value="Mr.">
+            <label for="mr">Mr.</label>
 
-        <input type="radio" id="ms" name="title" value="Ms.">
-        <label for="ms">Ms.</label>
+            <input type="radio" id="ms" name="title" value="Ms.">
+            <label for="ms">Ms.</label>
 
-        <input type="radio" id="phd" name="title" value="PhD.">
-        <label for="phd">PhD.</label>
-        <br>
+            <input type="radio" id="phd" name="title" value="PhD.">
+            <label for="phd">PhD.</label>
+        </fieldset>
 
         <label for="payment">Payment</label>
-        <select id="payment">
+        <select id="payment" name="payment">
             <option value="visa">Visa</option>
             <option value="mastercard">Mastercard</option>
             <option value="giftcard">Gift Card</option>
@@ -58,15 +61,15 @@
         <br>
 
         <label for="subscribe">Subscribe</label>
-        <input type="checkbox" id="subscribe">
+        <input type="checkbox" id="subscribe" name="subscribe">
         <br>
 
         <label for="comment">Comment</label>
-        <textarea id="comment" rows="3" cols="25"></textarea>
+        <textarea id="comment" name="comment" rows="3" cols="25"></textarea>
         <br>
 
         <label for="file">File</label>
-        <input type="file" id="file" accept="image/png, image/jpeg">
+        <input type="file" id="file" name="file" accept="image/png, image/jpeg">
         <br>
 
         <input type="reset">
